@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar color de Varios Elementos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cambiar Color de Clases</h1>
+
+    <p class="nota">Nota 1.</p>
+    <p class="nota">Nota 2.</p>
+    <p class="nota">Nota 3.</p>
+
+    <button onclick="cambiarColorNotas()">Cambiar Color de Texto a Rosa</button>
+    <a href="index.html" class="back-link">Volver al Menu</a>
+
+    <script>
+        function cambiarColorNotas() {
+            const notas = document.getElementsByClassName("nota");
+
+            for (let i = 0; i < notas.length; i++) {
+                notas[i].style.color = "pink"; 
+                notas[i].style.borderColor = "pink"; 
+            }
+        }
+    </script>
+    
+</body>
+</html>

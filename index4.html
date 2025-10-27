@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cambiar Fondo de Secciones</h1>
+
+    <section>
+        <h2>Sección Uno</h2>
+        <p>Este es el contenido de la primera sección.</p>
+    </section>
+
+    <section>
+        <h2>Sección Dos</h2>
+        <p>Este es el contenido de la segunda sección.</p>
+    </section>
+
+    <section>
+        <h2>Sección Tres</h2>
+        <p>Este es el contenido de la tercera sección.</p>
+    </section>
+
+    <button onclick="cambiarFondoSecciones()">Cambiar Fondo a Menta</button>
+    <a href="index.html" class="back-link">Volver al Menu</a>
+
+    <script>
+        function cambiarFondoSecciones() {
+            const secciones = document.querySelectorAll("section");
+            const nuevoColor = "lightgreen"; 
+            secciones.forEach(seccion => {
+                seccion.style.backgroundColor = nuevoColor;
+            });
+        }
+    </script>
+
+    <a href="index.html" class="back-link">Volver al Menú</a>
+</body>
+</html>

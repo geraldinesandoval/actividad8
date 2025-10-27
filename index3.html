@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mostrar/Ocultar Imagen</h1>
+
+    <img id="imagen" src="images/Captura de pantalla 2025-10-15 132558.png" alt="imagen1">
+
+    <button onclick="alternarVisibilidad()">Mostrar/Ocultar Imagen</button>
+
+    <a href="index.html" class="back-link">Volver al Menu</a>
+
+    <script>
+        function alternarVisibilidad() {
+            const imagen = document.querySelector("#imagen");
+
+            if (imagen.style.display === "none") {
+                imagen.style.display = "block";
+            } else {
+                imagen.style.display = "none";
+            }
+        }
+    </script>
+
+    <a href="index.html" class="back-link">Volver al Menú</a>
+</body>
+</html>

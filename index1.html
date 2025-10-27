@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar texto de un encabezado</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+    <h1>Cambiar el texto del encabezado</h1>
+    <h2 id="tituloPrincipal">Página original</h2>
+    <button onclick="cambiarTexto()">Cambiar Título</button>
+    <a href="index.html" class="back-link">Volver al Menu</a>
+    </div>
+
+    <script>
+        function cambiarTexto() {
+            const encabezado = document.getElementById("tituloPrincipal");
+            encabezado.innerText = "ChocoAventuras";
+        }
+    </script>
+</body>
+</html>
